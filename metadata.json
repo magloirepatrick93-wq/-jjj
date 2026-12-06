@@ -1,0 +1,6 @@
+{
+  "name": "StockClair",
+  "description": "Gestion de stock, livraisons, ventes et bénéfice estimé en quatre écrans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
